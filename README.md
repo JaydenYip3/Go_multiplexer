@@ -1,0 +1,1 @@
+mutliplex using C++ to handle multiple instances of neovim, using pipes neovim to communicate to the C++ program and the MCP client , used postman to test mcp while also using multiplxer to host HTTP as well for online sources
